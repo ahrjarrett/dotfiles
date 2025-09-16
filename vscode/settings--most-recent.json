@@ -1,0 +1,776 @@
+{
+  "editor.inlayHints.enabled": "offUnlessPressed",
+  // "typescript.validate.enable": false,
+	"editor.maxTokenizationLineLength": 10000,
+	"audioCues.volume": 0,
+	"editor.showFoldingControls": "always",
+	"editor.inlineSuggest.enabled": true,
+	"workbench.layoutControl.enabled": false,
+	"editor.renderWhitespace": "none",
+
+  /** Show hidden files/folders in the explorer */
+  "explorer.excludeGitIgnore": false,
+  "http.proxySupport": "off",
+
+	"yassnippet.path": ".doom.d/snippets",
+	"editor.snippetSuggestions": "inline",
+	"editor.snippets.codeActions.enabled": true,
+	"editor.suggest.showSnippets": true,
+	"typescript.suggest.completeFunctionCalls": false,
+
+	"editor.folding": false,
+	"editor.glyphMargin": false,
+	"editor.lineNumbersMinChars": 1,
+
+	"__20": ["/******************/",
+		"/********* THEME *********/",
+		"/*************************/"
+	],
+	"workbench.iconTheme": "vs-seti",
+	"window.titleBarStyle": "custom",
+  "editor.tokenColorCustomizations": {
+    "[Leuven Light]": {
+      "textMateRules": [
+        { "scope": "emphasis", "settings": { "fontStyle": "italic" } },
+
+        // { "name": "Object Props", "scope": [ "support.type.property-name" ], "settings": { "fontStyle": "italic" } },
+        // { "name": "JSDoc Comments", "scope": "comment.block.documentation", "settings": { "fontStyle": "italic" } },
+        // { "name": "Type parameters", "scope": "entity.name.type", "settings": { "fontStyle": "bold", "foreground": "#AB6526" } },
+        // { "name": "Type parameters", "scope: "type", "settings": { "fontStyle": "#D0372D" },
+        // { "name": "String interpolation", "settings": { "fontStyle": "italic" }, "scope": [
+        //     "punctuation.definition.template-expression.begin",
+        //     "punctuation.definition.template-expression.end",
+        //     "punctuation.section.embedded" ] },
+
+      ]
+    }
+  },
+
+
+	"__30": ["/*********************/",
+		"/********* MISC EXT *********/",
+		"/****************************/"
+	],
+	"xstate.nestTypegenFiles": false,
+
+	"__40": ["/********************/",
+		"/********* COPILOT *********/",
+		"/***************************/"
+	],
+	"editor.action.inlineSuggest.commit": "ctrl+cmd+z",
+
+	"__50": ["/****************/",
+		"/********* TAB *********/",
+		"/***********************/"
+	],
+	"editor.detectIndentation": false,
+	"editor.tabCompletion": "onlySnippets",
+	"editor.tabSize": 2,
+	"editor.useTabStops": false,
+	"editor.comments.insertSpace": true,
+	"editor.trimAutoWhitespace": true,
+	"editor.insertSpaces": true,
+
+	"__51": ["/*************************/",
+		"/********* AUTOCOMPLETE *********/",
+		"/********************************/"
+	],
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": false,
+    "strings": false
+  },
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.acceptSuggestionOnEnter": "smart",
+  "editor.suggest.localityBonus": true,
+  "editor.suggest.matchOnWordStartOnly": true,
+  "editor.suggest.showClasses": false,
+  "editor.suggest.showColors": false,
+  "editor.suggest.showConstructors": false,
+  "editor.suggest.showEnumMembers": false,
+  "editor.suggest.showConstants": true,
+	"editor.suggestSelection": "recentlyUsedByPrefix",
+  "editor.suggest.showFiles": true,
+  // "editor.suggestOnTriggerCharacters": false,
+  "emmet.triggerExpansionOnTab": false,
+  "editor.suggest.showFunctions": true,
+  "editor.suggest.showInterfaces": true,
+  // "type"
+
+
+
+
+
+
+
+
+
+
+
+	"__60": ["/********************************/",
+		"/********* FP-TS CODEGEN *********/",
+		"/********************************/"
+	],
+	"fp-ts-codegen.foldName": "match",
+	"fp-ts-codegen.tagName": "_tag",
+	"fp-ts-codegen.encoding": "fp-ts",
+	"fp-ts-codegen.handlersStyle": "record",
+	"fp-ts-codegen.matcheeName": "fa",
+	"fp-ts-codegen.handlersName": "handlers",
+
+	"__70": ["/************************/",
+		"/********* HOVER *********/",
+		"/*************************/"
+	],
+	"editor.hover.enabled": false,
+
+	"__80": ["/***********************/",
+		"/********* FONT *********/",
+		"/************************/"
+	],
+	"editor.fontFamily": "MonoLisa Variable",
+	"editor.fontSize": 15,
+	"editor.lineHeight": 20.5,
+	"editor.fontWeight": "400",
+	"editor.fontLigatures": true,
+	"editor.renderLineHighlight": "line",
+	"editor.occurrencesHighlight": false,
+	"editor.selectionHighlight": false,
+
+	"__90": ["/**************************/",
+		"/******* FORMATTING ********/",
+		"/***************************/"
+	],
+	"editor.formatOnSave": true,
+	"editor.formatOnSaveMode": "file",
+	"editor.defaultFormatter": "dbaeumer.vscode-eslint",
+	"[typescript]": {
+		"editor.defaultFormatter": "vscode.typescript-language-features"
+	},
+	"[javascript]": {
+		"editor.defaultFormatter": "dbaeumer.vscode-eslint"
+	},
+	"[json]": {
+		"editor.defaultFormatter": "dbaeumer.vscode-eslint"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "dbaeumer.vscode-eslint"
+	},
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "vscode.typescript-language-features"
+	},
+
+	"__100": ["/**************************/",
+		"/******* ORG MODE ********/",
+		"/***************************/"
+	],
+
+	"org.todoKeywords": ["TODO", "DONE", "REFACTOR", "ADD-TEST"],
+
+	"__110": ["/**************************/",
+		"/******* VIM ********/",
+		"/***************************/"
+	],
+	"vim.leader": "<space>",
+	"vim.handleKeys": {
+		"<C-c>": false,
+		"<C-g>": false
+	},
+	"vim.useSystemClipboard": true,
+	"vim.overrideCopy": true,
+	"vim.highlightedyank.enable": true,
+	"vim.debug.silent": true,
+
+	"__120": ["/**************************/",
+		"/******* VSPACECODE ********/",
+		"/***************************/"
+	],
+	"[magit]": {
+		"editor.fontWeight": 500,
+		"editor.fontFamily": "MonoLisa Variable",
+		"editor.lineNumbers": "off",
+		"editor.lineHeight": 19.5,
+		"editor.minimap.enabled": false,
+		"editor.renderWhitespace": "none",
+		"editor.fontSize": 13,
+    "editor.fontLigatures": true
+	},
+
+	"vspacecode.bindingOverrides": [{
+			"keys": "g",
+			"name": "+Magit",
+			"type": "bindings",
+			"bindings": [{
+					"key": "s",
+					"name": "Status",
+					"type": "command",
+					"command": "magit.status"
+				},
+				{
+					"key": "d",
+					"name": "Diff",
+					"type": "command",
+					"command": "magit.diff-file"
+				},
+				{
+					"key": "g",
+					"name": "Status",
+					"type": "command",
+					"command": "magit.status"
+				},
+				{
+					"key": "tab",
+					"name": "Toggle fold",
+					"type": "command",
+					"command": "magit.toggle-fold"
+				},
+        {
+          "key": "f",
+          "name": "File popup",
+          "type": "command",
+          "command": "magit.file-popup"
+        }
+			]
+		},
+		{
+			"keys": ":",
+			"name": "+TypeScript",
+			"type": "bindings",
+			"bindings": [{
+					"key": "p",
+					"name": "Peek Definition",
+					"type": "command",
+					"command": "editor.action.peekDefinition"
+				},
+				{
+					"key": "r",
+					"name": "Reveal Definition Aside",
+					"type": "command",
+					"command": "editor.action.revealDefinitionAside"
+				},
+				{
+					"key": "h",
+					"name": "Show Definition Preview Hover",
+					"type": "command",
+					"command": "editor.action.showDefinitionPreviewHover"
+				},
+				{
+					"key": "R",
+					"name": "Rename",
+					"type": "command",
+					"command": "editor.action.rename"
+				},
+				{
+					"key": "F",
+					"name": "Find All File References",
+					"type": "command",
+					"command": "typescript.findAllFileReferences"
+				},
+				{
+					"key": "v",
+					"name": "Select Typescript Version",
+					"type": "command",
+					"command": "typescript.selectTypeScriptVersion"
+				},
+				{
+					"key": "l",
+					"name": "Open TS Server Log",
+					"type": "command",
+					"command": "typescript.openTsServerLog"
+				},
+				{
+					"key": "c",
+					"name": "Go to Project Config",
+					"type": "command",
+					"command": "typescript.goToProjectConfig"
+				},
+				{
+					"key": "+",
+					"name": "Reload Projects",
+					"type": "command",
+					"command": "typescript.reloadProjects"
+				},
+				{
+					"key": "_",
+					"name": "Restart TS Server",
+					"type": "command",
+					"command": "typescript.restartTsServer"
+				}
+			]
+		},
+		{
+			"keys": "e",
+			"name": "+Errors",
+			"type": "bindings",
+			"bindings": [{
+					"key": ".",
+					"name": "Error transient....",
+					"type": "transient",
+					"bindings": [{
+							"key": "n",
+							"name": "Next error",
+							"type": "command",
+							"command": "editor.action.marker.nextInFiles"
+						},
+						{
+							"key": "p",
+							"name": "Previous error",
+							"type": "command",
+							"command": "editor.action.marker.prevInFiles"
+						},
+						{
+							"key": "N",
+							"name": "Previous error",
+							"type": "command",
+							"command": "editor.action.marker.prevInFiles"
+						}
+					]
+				},
+				{
+					"key": "F",
+					"name": "Quick fix",
+					"type": "command",
+					"command": "editor.action.quickFix"
+				},
+				{
+					"key": "l",
+					"name": "List errors",
+					"type": "command",
+					"command": "workbench.actions.view.problems"
+				},
+				{
+					"key": "n",
+					"name": "Next error",
+					"type": "command",
+					"command": "editor.action.marker.nextInFiles"
+				},
+				{
+					"key": "p",
+					"name": "Previous error",
+					"type": "command",
+					"command": "editor.action.marker.prevInFiles"
+				},
+				{
+					"key": "N",
+					"name": "Previous error",
+					"type": "command",
+					"command": "editor.action.marker.prevInFiles"
+				}
+			]
+		},
+		{
+			"keys": "f",
+			"name": "+File",
+			"type": "bindings",
+			"bindings": [{
+					"key": "f",
+					"name": "Open file/folder",
+					"type": "command",
+					"command": "file-browser.open"
+				},
+				{
+					"key": "l",
+					"name": "Change file language",
+					"type": "command",
+					"command": "workbench.action.editor.changeLanguageMode"
+				},
+				{
+					"key": "n",
+					"name": "New file",
+					"type": "command",
+					"command": "explorer.newFile"
+				},
+				{
+					"key": "N",
+					"name": "New folder",
+					"type": "command",
+					"command": "explorer.newFolder"
+				},
+				{
+					"key": "o",
+					"name": "+Open with",
+					"type": "command",
+					"command": "explorer.openWith"
+				},
+				{
+					"key": "r",
+					"name": "+Open recent",
+					"type": "command",
+					"command": "workbench.action.openRecent"
+				},
+				{
+					"key": "s",
+					"name": "Save file",
+					"type": "command",
+					"command": "workbench.action.files.save"
+				},
+				{
+					"key": "t",
+					"name": "Toggle tree/explorer view",
+					"type": "conditional",
+					"bindings": [{
+							"key": "",
+							"name": "Show explorer view",
+							"type": "command",
+							"command": "workbench.view.explorer"
+						},
+						{
+							"key": "when:sideBarVisible && explorerViewletVisible",
+							"name": "Hide side bar",
+							"type": "command",
+							"command": "workbench.action.toggleSidebarVisibility"
+						}
+					]
+				},
+				{
+					"key": "w",
+					"name": "Open active in new window",
+					"type": "command",
+					"command": "workbench.action.files.showOpenedFileInNewWindow"
+				},
+				{
+					"key": "D",
+					"name": "Delete current file",
+					"type": "commands",
+					"commands": ["workbench.files.action.showActiveFileInExplorer", "deleteFile"]
+				},
+				{
+					"key": "L",
+					"name": "Locate file",
+					"type": "command",
+					"command": "revealFileInOS"
+				},
+				{
+					"key": "R",
+					"name": "Rename file",
+					"type": "commands",
+					"commands": ["workbench.files.action.showActiveFileInExplorer", "renameFile"]
+				},
+				{
+					"key": "S",
+					"name": "Save all files",
+					"type": "command",
+					"command": "workbench.action.files.saveAll"
+				},
+				{
+					"key": "T",
+					"name": "Show active file in tree/explorer view",
+					"type": "command",
+					"command": "workbench.files.action.showActiveFileInExplorer"
+				},
+				{
+					"key": "e",
+					"name": "+Emacs/VSpaceCode",
+					"type": "bindings",
+					"bindings": [{
+							"key": "d",
+							"name": "Open settings",
+							"type": "command",
+							"command": "workbench.action.openGlobalSettings"
+						},
+						{
+							"key": "k",
+							"name": "Open global key bindings",
+							"type": "command",
+							"command": "workbench.action.openGlobalKeybindings"
+						},
+						{
+							"key": "l",
+							"name": "Open language settings",
+							"type": "command",
+							"command": "workbench.action.configureLanguageBasedSettings"
+						},
+						{
+							"key": "s",
+							"name": "Configure user snippets",
+							"type": "command",
+							"command": "workbench.action.openSnippets"
+						},
+						{
+							"key": "w",
+							"name": "Open workspace settings",
+							"type": "command",
+							"command": "workbench.action.openWorkspaceSettings"
+						},
+						{
+							"key": "D",
+							"name": "Open settings JSON",
+							"type": "command",
+							"command": "workbench.action.openSettingsJson"
+						},
+						{
+							"key": "K",
+							"name": "Open global key bindings JSON",
+							"type": "command",
+							"command": "workbench.action.openGlobalKeybindingsFile"
+						},
+						{
+							"key": "W",
+							"name": "Open workspace settings JSON",
+							"type": "command",
+							"command": "workbench.action.openWorkspaceSettingsFile"
+						}
+					]
+				},
+				{
+					"key": "i",
+					"name": "+Indentation",
+					"type": "bindings",
+					"bindings": [{
+							"key": "d",
+							"name": "Detect indentation",
+							"type": "command",
+							"command": "editor.action.detectIndentation"
+						},
+						{
+							"key": "i",
+							"name": "Change indentation",
+							"type": "command",
+							"command": "changeEditorIndentation"
+						},
+						{
+							"key": "r",
+							"name": "Reindent",
+							"type": "command",
+							"command": "editor.action.reindentlines"
+						},
+						{
+							"key": "s",
+							"name": "Convert indentation to spaces",
+							"type": "command",
+							"command": "editor.action.indentationToSpaces"
+						},
+						{
+							"key": "t",
+							"name": "Convert indentation to tabs",
+							"type": "command",
+							"command": "editor.action.indentationToTabs"
+						},
+						{
+							"key": "R",
+							"name": "Reindent selected",
+							"type": "command",
+							"command": "editor.action.reindentselectedlines"
+						}
+					]
+				},
+				{
+					"key": "y",
+					"name": "+Yank",
+					"type": "bindings",
+					"bindings": [{
+							"key": "c",
+							"name": "Copy path of active file with line and column",
+							"type": "command",
+							"command": "vspacecode.copyPathWithLineColumn"
+						},
+						{
+							"key": "d",
+							"name": "Copy directory path of the active file",
+							"type": "command",
+							"command": "vspacecode.copyDirectoryPath"
+						},
+						{
+							"key": "l",
+							"name": "Copy path of active file with line",
+							"type": "command",
+							"command": "vspacecode.copyPathWithLine"
+						},
+						{
+							"key": "n",
+							"name": "Copy filename of active file",
+							"type": "command",
+							"command": "vspacecode.copyFilename"
+						},
+						{
+							"key": "y",
+							"name": "Copy path of active file",
+							"type": "command",
+							"command": "vspacecode.copyPath"
+						},
+						{
+							"key": "C",
+							"name": "Copy relative path of active file with line and column",
+							"type": "command",
+							"command": "vspacecode.copyRelativePathWithLineColumn"
+						},
+						{
+							"key": "D",
+							"name": "Copy relative directory path of the active file",
+							"type": "command",
+							"command": "vspacecode.copyRelativeDirectoryPath"
+						},
+						{
+							"key": "L",
+							"name": "Copy relative path of active file with line",
+							"type": "command",
+							"command": "vspacecode.copyRelativePathWithLine"
+						},
+						{
+							"key": "N",
+							"name": "Copy filename without extension of active file",
+							"type": "command",
+							"command": "vspacecode.copyFilenameBase"
+						},
+						{
+							"key": "Y",
+							"name": "Copy relative path of active file",
+							"type": "command",
+							"command": "vspacecode.copyRelativePath"
+						}
+					]
+				}
+			]
+		}
+
+	],
+
+	"files.exclude": {
+		"**/node_modules": true
+	},
+
+	"vim.startInInsertMode": false,
+  "vim.enableNeovim": true,
+  "vim.neovimPath": "/usr/local/bin/nvim",
+	"vim.easymotion": true,
+	"vim.easymotionDimBackground": true,
+	"vim.easymotionJumpToAnywhereRegex": "\\b[A-Za-z0-9]|[A-Za-z0-9]\\b|_.|#.|[a-z][A-Z]",
+	"vim.easymotionMarkerFontWeight": "bold",
+	"vim.incsearch": true,
+	"vim.hlsearch": true,
+
+	"vim.vimrc.enable": false,
+	"vim.startofline": true,
+	"vim.foldfix": true,
+	"vim.mouseSelectionGoesIntoVisualMode": true,
+	"vim.scroll": 16,
+	"vim.replaceWithRegister": false,
+	// "editor.autoIndent": "full",
+	"editor.cursorBlinking": "solid",
+	"editor.cursorStyle": "line",
+	"editor.letterSpacing": 0.3,
+	"editor.minimap.enabled": false,
+	"editor.wordWrap": "off",
+	"search.showLineNumbers": true,
+	"zenMode.centerLayout": false,
+	"workbench.colorCustomizations": {
+		"editorCursor.foreground": "#EEAD0B",
+		"editorCursor.background": "#efeae9",
+		"tab.activeModifiedBorder": "#ff0000",
+		"tab.inactiveModifiedBorder": "#ff0000",
+		"tab.unfocusedActiveModifiedBorder": "#ff0000",
+		"tab.unfocusedInactiveModifiedBorder": "#ff0000",
+		"[Night Owl]": {
+			"activityBar.background": "#000C1D",
+			"activityBar.border": "#102A44",
+			"sideBar.background": "#001122",
+			"sideBar.border": "#102A44",
+			"sideBar.foreground": "#8BADC1"
+		},
+		"[Night Owl (No Italics)]": {
+			"activityBar.background": "#000C1D",
+			"activityBar.border": "#102A44",
+			"sideBar.background": "#001122",
+			"sideBar.border": "#102A44",
+			"sideBar.foreground": "#8BADC1"
+		},
+		"[leuven-light]": {}
+	},
+	"breadcrumbs.enabled": true,
+	"files.watcherExclude": {
+    "**/.bloop": true,
+    "**/.metals": true,
+    "**/.ammonite": true
+  },
+  "metals.javaHome": "/Users/andrewjarrett/.jabba/jdk/adopt@1.11.0-7/Contents/Home",
+	"typescript.updateImportsOnFileMove.enabled": "always",
+	"explorer.confirmDragAndDrop": false,
+	"explorer.confirmDelete": false,
+	"javascript.updateImportsOnFileMove.enabled": "always",
+	"workbench.editor.enablePreview": false,
+	"workbench.editor.enablePreviewFromQuickOpen": false,
+	"editor.multiCursorModifier": "alt",
+	"editor.accessibilitySupport": "off",
+	"editor.find.cursorMoveOnType": false,
+	"terminal.integrated.defaultProfile.osx": "fish",
+	"terminal.external.osxExec": "iTerm.app",
+	"git.allowNoVerifyCommit": true,
+	"editor.suggest.snippetsPreventQuickSuggestions": true,
+  "emmet.showExpandedAbbreviation": "never",
+
+	"yassnippet.mapping": {
+		"shellscript": "sh-mode",
+		"typescript": "typescript-mode"
+	},
+	"terminal.integrated.tabs.location": "left",
+	"vim.normalModeKeyBindingsNonRecursive": [{
+			"before": ["<space>"],
+			"commands": ["vspacecode.space"]
+		},
+		{
+			"before": [","],
+			"commands": ["vspacecode.space", {
+				"command": "whichkey.triggerKey",
+				"args": "m"
+			}]
+		}
+	],
+	"vim.visualModeKeyBindingsNonRecursive": [{
+			"before": ["<space>"],
+			"commands": ["vspacecode.space"]
+		},
+		{
+			"before": [","],
+			"commands": ["vspacecode.space", {
+				"command": "whichkey.triggerKey",
+				"args": "m"
+			}]
+		}
+	],
+	"terminal.integrated.tabs.enabled": true,
+	"git.confirmNoVerifyCommit": true,
+	"whichkey.sortOrder": "nonNumberFirst",
+	"debug.onTaskErrors": "debugAnyway",
+	"editor.lineNumbers": "on",
+	"editor.wordSeparators": "/\\()\"':,.;<>~!@#$%^&*|+=[]{}`?-",
+	"workbench.editorAssociations": {
+		"*.ipynb": "jupyter-notebook"
+	},
+	"typescript.tsserver.log": "off",
+	"security.workspace.trust.untrustedFiles": "open",
+	"notebook.cellToolbarLocation": {
+		"default": "right",
+		"jupyter-notebook": "left"
+	},
+	"diffEditor.codeLens": true,
+	"explorer.fileNesting.patterns": {
+		"*.ts": "${capture}.js",
+		"*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+		"*.jsx": "${capture}.js",
+		"*.tsx": "${capture}.ts",
+		"tsconfig.json": "tsconfig.*.json",
+		"package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml"
+	},
+	"workbench.startupEditor": "none",
+	"github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "yaml": false,
+    "typescript": false
+  },
+	"workbench.colorTheme": "Leuven Light",
+	"git.autofetch": true,
+	"workbench.activityBar.visible": false,
+  "editor.stickyScroll.enabled": true,
+  "workbench.sideBar.location": "right",
+  "remote.SSH.remotePlatform": {
+    "sandbox.metdu4.csb": "linux",
+    "1e4aa06b-0788-4801-8699-467dde63f8e5.ahrjarrett.reform-early-iteration.main.csb": "linux"
+  },
+  "editor.unicodeHighlight.allowedCharacters": {
+    "∪": true,
+    "⋁": true
+  }
+}
